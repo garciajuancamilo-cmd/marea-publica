@@ -31,7 +31,7 @@ def guion(data):
         ("intro", "[curious] Nueve de cada diez contratos públicos del Caribe se firman con una persona, "
                   "no con una empresa. En la Alcaldía de Cartagena, 96 de cada 100.",
          {"rango": "CÓMO LEER SECOP",
-          "banda": {"arriba": ["9 de cada 10", "contratos"], "abajo": ["con personas,", "no empresas"]}}),
+          "banda": {"arriba": ["9 de cada 10", "con personas"], "abajo": ["no con empresas"]}}),
         ("ficha_doc", "Cómo leerlo en SECOP: mira el tipo de documento del contratista. Si dice cédula de ciudadanía, "
                       "es una persona natural. Si dice NIT, casi siempre es una empresa.", {}),
         ("dos", "La mayoría de los contratos con personas son de servicios profesionales y de apoyo a la gestión, "

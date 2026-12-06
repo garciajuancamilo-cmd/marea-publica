@@ -44,7 +44,7 @@ def guion(data):
         ("intro", "[seriously] En Planeta Rica, casi 9 de cada 10 procesos abiertos a competencia recibieron "
                   "una sola oferta. En Cartagena, 2.",
          {"rango": "RANKING · DESDE 2024",
-          "banda": {"arriba": ["Planeta Rica: 89", "Cartagena: 20"], "abajo": ["de cada 100:", "una sola oferta"]}}),
+          "banda": {"arriba": ["Una sola oferta:", "Planeta Rica 89"], "abajo": ["Cartagena 20"]}}),
         ("frases", "Es el ranking de alcaldías del Caribe con al menos 30 procesos competitivos adjudicados desde 2024.",
          {"y": 470, "lineas": [("RANKING", 44, SEA), ("", 30, SALT), ("Oferente", 100, SALT), ("único", 100, SALT),
                                ("Alcaldías con 30+", 76, EMBER), ("procesos competitivos", 64, MUTED),
