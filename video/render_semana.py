@@ -140,6 +140,7 @@ PRONUNCIACION = {
     "SECOP": "/seˈkop/", "NIT": "/nit/", "UNSPSC": "U N S P S C",
     "Magangué": "/maɣaŋˈɡe/", "Ciénaga": "/ˈsjenaɣa/", "Riohacha": "/rioˈat͡ʃa/",
     "Mompós": "/momˈpos/", "Uribia": "/uˈɾiβja/",
+    "CSB": "ce ese be", "Carsucre": "/kaɾˈsukɾe/",
     # Departamento del Cesar: aguda (ce-SAR), no el nombre César.
     "Cesar": "Cesár",  # la tilde fuerza el acento en -SAR
 }
@@ -478,10 +479,14 @@ def punto_de_inicio(musica, total, t_cierre):
 
 
 # ---------- principal ----------
+# Archivo de datos. Las piezas aprobadas pueden fijar una copia congelada (video/datos/)
+# para que el video muestre exactamente las cifras que se aprobaron.
+DATOS = os.path.join(RAIZ, "site", "data.json")
+
 def main():
     salida = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RAIZ, "video", "salida", "semana.mp4")
     os.makedirs(os.path.dirname(salida), exist_ok=True)
-    data = json.load(open(os.path.join(RAIZ, "site", "data.json"), encoding="utf-8"))
+    data = json.load(open(DATOS, encoding="utf-8"))
     if not data.get("sem"):
         raise SystemExit("data.json no trae el bloque 'sem'")
     escenas, caption = guion(data)
