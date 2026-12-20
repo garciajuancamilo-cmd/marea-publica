@@ -1,0 +1,914 @@
+{
+ "fecha": "2026-12-20T14:18:18.136248+00:00",
+ "ig_usuario": "marea_publica",
+ "ig_seguidores": 111,
+ "fb_pagina": "Marea Pública",
+ "piezas": {
+  "consejo-20261120": {
+   "publicado": "2026-11-20T23:46:39.415498+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Df-3m8xjYXX/",
+    "id": "17888594637503618",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-20T23:47:11+0000",
+    "reach": 127,
+    "views": 147,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6399,
+    "ig_reels_video_view_total_time": 851114
+   },
+   "fb": {
+    "id": "2530805150734861",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "consejo-20261127": {
+   "publicado": "2026-11-28T00:22:47.498929+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DgQ9WeDN1hk/",
+    "id": "18141173206724885",
+    "comments_count": 0,
+    "like_count": 3,
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-28T00:23:40+0000",
+    "reach": 73,
+    "views": 82,
+    "likes": 3,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 7116,
+    "ig_reels_video_view_total_time": 547952
+   },
+   "fb": {
+    "id": "1902349647433588",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "consejo-20261204": {
+   "publicado": "2026-12-05T03:47:21.344930+00:00",
+   "fb": {
+    "id": "1907581357075711",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "consejo-20261211": {
+   "publicado": "2026-12-12T11:48:19.298593+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Dg2O8WGB-kM/",
+    "id": "18130982608909514",
+    "comments_count": 0,
+    "like_count": 1,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-12T11:49:19+0000",
+    "reach": 47,
+    "views": 62,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6365,
+    "ig_reels_video_view_total_time": 350127
+   },
+   "fb": {
+    "id": "1788223898908833",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "lanzamiento-post1": {
+   "publicado": "2026-11-16T23:42:19.582128+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/p/Df0kOo2DUWR/",
+    "id": "18102716693559142",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_type": "CAROUSEL_ALBUM",
+    "timestamp": "2026-11-16T23:45:04+0000",
+    "reach": 99,
+    "views": 152,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 4,
+    "profile_visits": 5,
+    "follows": 0
+   },
+   "fb": {
+    "id": "1416225291579687_122103817443546568",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.",
+    "post_clicks": 0,
+    "post_video_views": 0
+   }
+  },
+  "lanzamiento-post2": {
+   "publicado": "2026-11-16T23:42:19.582128+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/p/Df0kGguj64o/",
+    "id": "17966834484079444",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_type": "CAROUSEL_ALBUM",
+    "timestamp": "2026-11-16T23:43:56+0000",
+    "reach": 8,
+    "views": 30,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "profile_visits": 0,
+    "follows": 0
+   },
+   "fb": {
+    "id": "1416225291579687_122103816519546568",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.",
+    "post_clicks": 0,
+    "post_video_views": 0
+   }
+  },
+  "lanzamiento-post3": {
+   "publicado": "2026-11-16T23:42:19.582128+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/p/Df0j-fRD7yn/",
+    "id": "18654496933043184",
+    "comments_count": 0,
+    "like_count": 3,
+    "media_type": "CAROUSEL_ALBUM",
+    "timestamp": "2026-11-16T23:42:51+0000",
+    "reach": 9,
+    "views": 20,
+    "likes": 3,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "profile_visits": 0,
+    "follows": 0
+   },
+   "fb": {
+    "id": "1416225291579687_122103815775546568",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.",
+    "post_clicks": 1,
+    "post_video_views": 0
+   }
+  },
+  "lanzamiento-reel": {
+   "publicado": "2026-11-17T23:50:04.468174+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Df3JnlhCA_4/",
+    "id": "18249031894314662",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-17T23:50:42+0000",
+    "reach": 137,
+    "views": 155,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 4740,
+    "ig_reels_video_view_total_time": 692118
+   },
+   "fb": {
+    "id": "1437887624666588",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "licitaciones-20261117": {
+   "publicado": "2026-11-18T00:26:03.619726+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Df3NvHwiHgo/",
+    "id": "18106333832644343",
+    "comments_count": 1,
+    "like_count": 3,
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-18T00:26:37+0000",
+    "reach": 100,
+    "views": 116,
+    "likes": 3,
+    "comments": 1,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 6473,
+    "ig_reels_video_view_total_time": 725084
+   },
+   "fb": {
+    "id": "1441542834810477",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "licitaciones-20261124": {
+   "publicado": "2026-11-25T00:21:12.261126+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DgJO1gKmbGv/",
+    "id": "18147489265589886",
+    "comments_count": 0,
+    "like_count": 5,
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-25T00:22:29+0000",
+    "reach": 109,
+    "views": 129,
+    "likes": 5,
+    "comments": 0,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 5343,
+    "ig_reels_video_view_total_time": 625226
+   },
+   "fb": {
+    "id": "1142408465335049",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "licitaciones-20261201": {
+   "publicado": "2026-12-02T01:12:00.244463+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DgbWHw8h0AH/",
+    "id": "18080629532741543",
+    "comments_count": 0,
+    "like_count": 6,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-02T01:12:32+0000",
+    "reach": 160,
+    "views": 189,
+    "likes": 6,
+    "comments": 0,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 7903,
+    "ig_reels_video_view_total_time": 1311967
+   },
+   "fb": {
+    "id": "1647533727054282",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "licitaciones-20261208": {
+   "publicado": "2026-12-09T07:52:55.505210+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DguFkQzxrxL/",
+    "id": "18127268110945445",
+    "comments_count": 1,
+    "like_count": 25,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-09T07:53:27+0000",
+    "reach": 1370,
+    "views": 1627,
+    "likes": 25,
+    "comments": 1,
+    "saved": 9,
+    "shares": 16,
+    "total_interactions": 52,
+    "ig_reels_avg_watch_time": 10399,
+    "ig_reels_video_view_total_time": 14663480
+   },
+   "fb": {
+    "id": "2715291478931045",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "licitaciones-20261215": {
+   "publicado": "2026-12-15T23:32:18.887123+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Dg_N55Yz6MS/",
+    "id": "18096688787226189",
+    "comments_count": 0,
+    "like_count": 23,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-15T23:33:44+0000",
+    "reach": 1330,
+    "views": 1538,
+    "likes": 23,
+    "comments": 0,
+    "saved": 9,
+    "shares": 19,
+    "total_interactions": 51,
+    "ig_reels_avg_watch_time": 10184,
+    "ig_reels_video_view_total_time": 13626361
+   },
+   "fb": {
+    "id": "2365825177595975",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "radar-20261116": {
+   "publicado": "2026-11-17T17:37:27.763007+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Df2fFfWDKBq/",
+    "id": "18051727841817836",
+    "comments_count": 0,
+    "like_count": 1,
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-17T17:38:59+0000",
+    "reach": 11,
+    "views": 18,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 11864,
+    "ig_reels_video_view_total_time": 177965
+   },
+   "fb": {
+    "id": "1035947042850354",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "radar-20261123": {
+   "publicado": "2026-11-24T00:22:29.050372+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DgGqF51gS3d/",
+    "id": "18155179999534855",
+    "comments_count": 0,
+    "like_count": 6,
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-24T00:23:00+0000",
+    "reach": 168,
+    "views": 202,
+    "likes": 6,
+    "comments": 0,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 15182,
+    "ig_reels_video_view_total_time": 2641721
+   },
+   "fb": {
+    "id": "2662190670964694",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "radar-20261130": {
+   "publicado": "2026-12-01T00:26:35.130631+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DgYsIGhMJZm/",
+    "id": "18020668619973364",
+    "comments_count": 0,
+    "like_count": 9,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-01T00:27:03+0000",
+    "reach": 475,
+    "views": 555,
+    "likes": 9,
+    "comments": 0,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 11,
+    "ig_reels_avg_watch_time": 12222,
+    "ig_reels_video_view_total_time": 5988783
+   },
+   "fb": {
+    "id": "1709285967298084",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "radar-20261207": {
+   "publicado": "2026-12-08T00:44:41.401856+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DgqvxEshsQE/",
+    "id": "18363534988217887",
+    "comments_count": 0,
+    "like_count": 4,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-08T00:45:15+0000",
+    "reach": 468,
+    "views": 542,
+    "likes": 4,
+    "comments": 0,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 11109,
+    "ig_reels_video_view_total_time": 5354673
+   },
+   "fb": {
+    "id": "1626916132071660",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "radar-20261214": {
+   "publicado": "2026-12-14T23:32:18.575199+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Dg8pC66BYWV/",
+    "id": "18117860063164960",
+    "comments_count": 0,
+    "like_count": 3,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-14T23:32:52+0000",
+    "reach": 124,
+    "views": 140,
+    "likes": 3,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 9725,
+    "ig_reels_video_view_total_time": 1196223
+   },
+   "fb": {
+    "id": "1993476708703601",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "ranking-20261119": {
+   "publicado": "2026-11-19T23:42:59.217355+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Df8SZMwHMjB/",
+    "id": "17951562156348246",
+    "comments_count": 0,
+    "like_count": 7,
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-19T23:43:31+0000",
+    "reach": 305,
+    "views": 348,
+    "likes": 7,
+    "comments": 0,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 12741,
+    "ig_reels_video_view_total_time": 4013471
+   },
+   "fb": {
+    "id": "1644322420765425",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "ranking-20261126": {
+   "publicado": "2026-11-26T23:55:35.057100+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DgOVZrDhQ3y/",
+    "id": "17875805481641878",
+    "comments_count": 0,
+    "like_count": 9,
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-26T23:56:05+0000",
+    "reach": 429,
+    "views": 506,
+    "likes": 9,
+    "comments": 0,
+    "saved": 3,
+    "shares": 1,
+    "total_interactions": 13,
+    "ig_reels_avg_watch_time": 10873,
+    "ig_reels_video_view_total_time": 4925560
+   },
+   "fb": {
+    "id": "1121954424228400",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "ranking-20261203": {
+   "publicado": "2026-12-04T05:51:11.812935+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Dgg_qg5CFhI/",
+    "id": "18128120260926353",
+    "comments_count": 0,
+    "like_count": 6,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-04T05:51:47+0000",
+    "reach": 349,
+    "views": 408,
+    "likes": 6,
+    "comments": 0,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 13172,
+    "ig_reels_video_view_total_time": 4755381
+   },
+   "fb": {
+    "id": "1135186056148601",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "ranking-20261210": {
+   "publicado": "2026-12-11T04:40:53.942918+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Dgy5LjOAV_L/",
+    "id": "18109960046380655",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-11T04:41:26+0000",
+    "reach": 128,
+    "views": 151,
+    "likes": 2,
+    "comments": 0,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 9546,
+    "ig_reels_video_view_total_time": 1269726
+   },
+   "fb": {
+    "id": "1448611996995030",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "ranking-20261217": {
+   "publicado": "2026-12-17T23:32:20.061442+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DhEXbmLBEkY/",
+    "id": "18667244248007635",
+    "comments_count": 0,
+    "like_count": 4,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-17T23:32:50+0000",
+    "reach": 236,
+    "views": 215,
+    "likes": 4,
+    "comments": 0,
+    "saved": 0,
+    "shares": 2,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 12472,
+    "ig_reels_video_view_total_time": 2294996
+   },
+   "fb": {
+    "id": "2172919763339562",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "resumen-20261121": {
+   "publicado": "2026-11-21T17:41:59.432678+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/p/DgAyvkuCdsa/",
+    "id": "17996873826061309",
+    "comments_count": 0,
+    "like_count": 3,
+    "media_type": "CAROUSEL_ALBUM",
+    "timestamp": "2026-11-21T17:42:47+0000",
+    "reach": 9,
+    "views": 28,
+    "likes": 3,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "profile_visits": 1,
+    "follows": 0
+   },
+   "fb": {
+    "id": "1416225291579687_122108318127546568",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.",
+    "post_clicks": 0,
+    "post_video_views": 0
+   }
+  },
+  "resumen-20261205": {
+   "publicado": "2026-12-06T02:40:32.852736+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/p/DglzflcD9Lc/",
+    "id": "18339515293279908",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_type": "CAROUSEL_ALBUM",
+    "timestamp": "2026-12-06T02:41:14+0000",
+    "reach": 13,
+    "views": 39,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "profile_visits": 1,
+    "follows": 0
+   },
+   "fb": {
+    "id": "1416225291579687_122114832663546568",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.",
+    "post_clicks": 0,
+    "post_video_views": 0
+   }
+  },
+  "resumen-20261212": {
+   "publicado": "2026-12-13T04:16:52.493232+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/p/Dg4AFZPjfqm/",
+    "id": "18142228147789842",
+    "comments_count": 0,
+    "like_count": 1,
+    "media_type": "CAROUSEL_ALBUM",
+    "timestamp": "2026-12-13T04:17:35+0000",
+    "reach": 9,
+    "views": 22,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "profile_visits": 0,
+    "follows": 0
+   },
+   "fb": {
+    "id": "1416225291579687_122117307771546568",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.",
+    "post_clicks": 0,
+    "post_video_views": 0
+   }
+  },
+  "secop-20261118": {
+   "publicado": "2026-11-19T00:17:50.959861+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Df5xrRjmVqz/",
+    "id": "18032217185919821",
+    "comments_count": 0,
+    "like_count": 3,
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-19T00:19:21+0000",
+    "reach": 28,
+    "views": 36,
+    "likes": 3,
+    "comments": 0,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 12304,
+    "ig_reels_video_view_total_time": 393752
+   },
+   "fb": {
+    "id": "2578432395901840",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "secop-20261125": {
+   "publicado": "2026-11-25T23:50:11.443595+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DgLwD1DTzhd/",
+    "id": "17979816495157226",
+    "comments_count": 0,
+    "like_count": 7,
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-25T23:51:22+0000",
+    "reach": 161,
+    "views": 192,
+    "likes": 7,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 17221,
+    "ig_reels_video_view_total_time": 2875989
+   },
+   "fb": {
+    "id": "1914354459546856",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "secop-20261202": {
+   "publicado": "2026-12-02T23:55:08.163277+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DgdyNLWzO6g/",
+    "id": "18120359762012805",
+    "comments_count": 0,
+    "like_count": 4,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-02T23:56:24+0000",
+    "reach": 122,
+    "views": 144,
+    "likes": 4,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 7448,
+    "ig_reels_video_view_total_time": 953422
+   },
+   "fb": {
+    "id": "1424890982967478",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "secop-20261209": {
+   "publicado": "2026-12-10T11:30:48.427203+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DgxDS87B0Bd/",
+    "id": "18121863053045638",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-10T11:31:21+0000",
+    "reach": 76,
+    "views": 83,
+    "likes": 2,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 7816,
+    "ig_reels_video_view_total_time": 633155
+   },
+   "fb": {
+    "id": "1159710019998217",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  },
+  "secop-20261216": {
+   "publicado": "2026-12-16T23:32:24.754965+00:00",
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DhBypYrtawW/",
+    "id": "18123291239110842",
+    "comments_count": 0,
+    "like_count": 1,
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-16T23:32:58+0000",
+    "reach": 52,
+    "views": 61,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7546,
+    "ig_reels_video_view_total_time": 407522
+   },
+   "fb": {
+    "id": "1184393667322519",
+    "compartidos": 0,
+    "comentarios": null,
+    "reacciones": null,
+    "error": "(#100) Tried accessing nonexisting field (shares)"
+   }
+  }
+ },
+ "fb_seguidores": {
+  "followers_count": 2,
+  "fan_count": 2,
+  "id": "1416225291579687"
+ },
+ "ig_cuenta": {
+  "profile_views": [
+   {
+    "id": "17841429924528640/insights/profile_views/day",
+    "name": "profile_views",
+    "period": "day",
+    "title": "Profile visits",
+    "description": "The number of times your profile was visited.",
+    "total_value": {
+     "value": 0
+    }
+   }
+  ],
+  "reach": [
+   {
+    "id": "17841429924528640/insights/reach/day",
+    "name": "reach",
+    "period": "day",
+    "title": "Accounts reached",
+    "description": "The number of unique accounts that have seen your content, at least once, including in ads. Content includes posts, stories, reels, videos and live videos. Reach is different from impressions, which may include multiple views of your content by the same accounts. This metric is estimated and in development.",
+    "total_value": {
+     "value": 2
+    }
+   }
+  ],
+  "follower_count": [
+   {
+    "id": "17841429924528640/insights/follower_count/day",
+    "name": "follower_count",
+    "period": "day",
+    "values": [
+     {
+      "value": 0,
+      "end_time": "2026-12-19T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-12-20T08:00:00+0000"
+     }
+    ],
+    "title": "Follower Count",
+    "description": "The number of Instagram accounts that followed you on each day."
+   }
+  ],
+  "website_clicks": [
+   {
+    "id": "17841429924528640/insights/website_clicks/day",
+    "name": "website_clicks",
+    "period": "day",
+    "title": "Website link taps",
+    "description": "The number of times the link to your website was tapped.",
+    "total_value": {
+     "value": 0
+    }
+   }
+  ],
+  "accounts_engaged": [
+   {
+    "id": "17841429924528640/insights/accounts_engaged/day",
+    "name": "accounts_engaged",
+    "period": "day",
+    "title": "Accounts engaged",
+    "description": "The number of accounts that have interacted with your content, including in ads. Content includes posts, stories, reels, videos and live videos. Interactions can include actions such as likes, saves, comments, shares or replies. These metrics are estimated and in development.",
+    "total_value": {
+     "value": 0
+    }
+   }
+  ]
+ }
+}
