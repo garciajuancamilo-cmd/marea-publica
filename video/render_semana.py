@@ -142,6 +142,7 @@ PRONUNCIACION = {
     "Mompós": "/momˈpos/", "Uribia": "/uˈɾiβja/",
     "CSB": "ce ese be", "Carsucre": "/kaɾˈsukɾe/",
     "CVS": "ce uve ese", "CRA": "ce erre a", "Corpamag": "/koɾpaˈmaɣ/", "Corpocesar": "/koɾposeˈsaɾ/",
+    "Baranoa": "/baɾaˈnoa/", "Becerril": "/beseˈril/", "Luruaco": "/luˈɾwako/",
     "Cereté": "/seɾeˈte/", "Apure": "/aˈpuɾe/", "LP-004-2026": "ele pe cero cero cuatro, dos mil veintiséis",
     # Departamento del Cesar: aguda (ce-SAR), no el nombre César.
     "Cesar": "Cesár",  # la tilde fuerza el acento en -SAR
